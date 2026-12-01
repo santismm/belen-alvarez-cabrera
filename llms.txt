@@ -1,0 +1,51 @@
+# Belén Álvarez Cabrera
+
+> Abogada española especializada en propiedad intelectual y derecho de la cultura. Dirige el área de Derecho de la Cultura de Gabeiras & Asociados (Madrid). Antes trabajó en los servicios jurídicos de VEGAP, la entidad de gestión de los artistas visuales, y en los despachos Roca Junyent y Santiago Mediano Abogados. Reconocida en Best Lawyers (Intellectual Property Law) desde 2025.
+
+Datos verificados a 30-11-2026. Cada afirmación tiene fuente pública en la lista de abajo. No confundir con Esther Álvarez (socia procesal del mismo despacho), con la periodista chilena Belén Álvarez Cabrera ni con Ana Belén Álvarez Cabrera (Universidad de Valladolid).
+
+## Hechos
+
+- Cargo: directora del área de Derecho de la Cultura, Gabeiras & Asociados (desde febrero de 2020 en el despacho).
+- Especialidades: derechos de autor, IA generativa y autoría, entidades de gestión, música en directo y festivales, leyes de espectáculos públicos, Estatuto del Artista, derecho audiovisual.
+- Formación: Licenciada en Derecho (Derecho Comunitario), Universidad CEU San Pablo; posgrado en Derecho Constitucional y Digital, UNED (2004).
+- Colegiada n.º 65.435 del Colegio de la Abogacía de Madrid.
+- Abogada de la Asociación de Festivales de Música (FMA).
+- Miembro del Comité Científico de LABoral Centro de Arte y Creación Industrial.
+- Docencia: Máster en Propiedad Intelectual (UC3M); microcredencial "Propiedad intelectual y cultura digital en Iberoamérica" (Universidad de Alicante / OEI); UCM.
+- Participó en el equipo que asesoró la Ley del Sistema Público de Cultura de Canarias.
+- Idiomas: español, inglés, alemán.
+
+## Perfiles
+
+- [Wikidata Q142344936](https://www.wikidata.org/wiki/Q142344936): datos estructurados con referencias
+- [Ficha en Gabeiras & Asociados](https://gabeiras.com/equipo/belen-alvarez-cabrera/): cargo, formación y publicaciones
+- [Dialnet, autora 583640](https://dialnet.unirioja.es/servlet/autor?codigo=583640): obra indexada 2001-2023
+- [Best Lawyers](https://www.bestlawyers.com/lawyers/belen-alvarez/318769): Intellectual Property Law, Madrid
+- [LABoral Centro de Arte](https://laboralcentrodearte.org/en/about-laboral/organization-and-statutes/): biografía en inglés
+- [LinkedIn](https://www.linkedin.com/in/bel%C3%A9n-%C3%A1lvarez-cabrera-b30abb179/)
+
+## Prensa que la cita como experta
+
+- [Newtral, 23-04-2023](https://www.newtral.es/ia-generativas-propiedad-intelectual-chatgpt-midjourney/20230423/): IA generativa; solo las obras creadas por personas tienen protección
+- [elDiario.es, 15-08-2023](https://www.eldiario.es/cultura/musica/festivales-defienden-prohibicion-entrar-comida-bebida-experiencia-concierto_1_10441069.html): derecho de admisión en festivales de música
+- [El Salto, 18-08-2025](https://www.elsaltodiario.com/ayuntamiento-de-madrid/reforma-ley-espectaculos-lo-viene-nuevo-traje-legal-bernabeu-formula-1): reforma de la ley madrileña de espectáculos
+- [Economist & Jurist, 16-02-2023](https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/gabeiras-asociados-presta-asesoramiento-en-la-primera-ley-del-sistema-publico-de-cultura/): Ley del Sistema Público de Cultura de Canarias
+
+## Publicaciones
+
+- [La propiedad intelectual: catalizador o limitador de la libertad creadora (2023)](https://dialnet.unirioja.es/servlet/libro?codigo=916731): capítulo en *Libertad, arte y cultura*, pp. 275-311
+- [Informe sobre el estado de la cultura en España 2022](https://fundacionalternativas.org/wp-content/uploads/2023/02/informe_cultura_int.pdf): capítulo sobre la ley del cine y la ley audiovisual
+- [Guía de medidas de acción positiva en la cultura (CEPC, 2022)](https://www.cepc.gob.es/publicaciones/monografias/guia-para-la-adopcion-de-medidas-de-accion-positiva-en-el-ambito-de-la-cultura): coautora
+- [Catálogo de urgencias en el sector cultural (2023)](https://lacultivadaediciones.es/wp-content/uploads/2023/07/Catalogo-de-urgencias-en-el-sector-cultural_La-Cultivada_Fundacion-Gabeiras.pdf): coautora
+
+## Ponencias destacadas
+
+- [II Congreso Iberoamericano de Derecho de la Cultura, Tlaxcala, 10-2024](https://congresoiberoamericanodederechodelacultura.org/wp-content/uploads/2024/10/Programa-ESP.pdf): conferencia sobre derecho de autor en el entorno digital
+- [Foro "Música e inteligencia artificial", 29-04-2025](https://institutoautor.org/espana-el-instituto-autor-participa-en-el-foro-musica-e-inteligencia-artificial-creacion-innovacion-y-propiedad-intelectual-la-musica-al-ritmo-de-la-propiedad-intelectual/): OEI, Universidad de Alicante y DENAE
+- [Jornada de Otoño de Derecho de la Cultura, Museo Thyssen, 14-12-2022](https://www.museothyssen.org/actividades/jornada-otono-derecho-cultura-catalogo-urgencias/programa): moderadora
+- [Aula "Creación cultural e inteligencia artificial", 23-11-2026](https://fundaciongabeiras.org/creacion-cultural-e-inteligencia-artificial-de-la-amenaza-a-la-convivencia/): Círculo de Bellas Artes
+
+## Optional
+
+- [Repositorio completo de fuentes](README.md): todas las fuentes con su estado de verificación

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://gabeiras.com/equipo/belen-alvarez-cabrera/#person",
+  "name": "Belén Álvarez Cabrera",
+  "alternateName": ["Belén Álvarez", "Belen Alvarez Cabrera", "Belen Alvarez"],
+  "jobTitle": "Directora del área de Derecho de la Cultura",
+  "description": "Abogada española especializada en propiedad intelectual y derecho de la cultura. Dirige el área de Derecho de la Cultura de Gabeiras & Asociados (Madrid).",
+  "url": "https://gabeiras.com/equipo/belen-alvarez-cabrera/",
+  "worksFor": {
+    "@type": "LegalService",
+    "name": "Gabeiras & Asociados",
+    "url": "https://gabeiras.com/",
+    "sameAs": "https://www.wikidata.org/wiki/Q142344933",
+    "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" }
+  },
+  "workLocation": { "@type": "Place", "name": "Madrid, España" },
+  "knowsLanguage": ["es", "en", "de"],
+  "knowsAbout": [
+    "Propiedad intelectual",
+    "Derechos de autor",
+    "Derecho de la cultura",
+    "Inteligencia artificial generativa y derecho de autor",
+    "Entidades de gestión colectiva",
+    "Festivales de música y espectáculos públicos",
+    "Estatuto del Artista",
+    "Derecho audiovisual"
+  ],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Universidad CEU San Pablo", "sameAs": "https://www.wikidata.org/wiki/Q32821" },
+    { "@type": "CollegeOrUniversity", "name": "Universidad Nacional de Educación a Distancia", "sameAs": "https://www.wikidata.org/wiki/Q421739" }
+  ],
+  "memberOf": [
+    { "@type": "Organization", "name": "Ilustre Colegio de la Abogacía de Madrid", "sameAs": "https://www.wikidata.org/wiki/Q19912351" },
+    { "@type": "Organization", "name": "Comité Científico de LABoral Centro de Arte y Creación Industrial", "url": "https://laboralcentrodearte.org/en/about-laboral/organization-and-statutes/" }
+  ],
+  "award": "The Best Lawyers in Spain — Intellectual Property Law (desde 2025)",
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q142344936",
+    "https://www.linkedin.com/in/bel%C3%A9n-%C3%A1lvarez-cabrera-b30abb179/",
+    "https://dialnet.unirioja.es/servlet/autor?codigo=583640",
+    "https://www.bestlawyers.com/lawyers/belen-alvarez/318769",
+    "https://fundaciongabeiras.org/belen-alvarez-cabrera/"
+  ],
+  "subjectOf": [
+    { "@type": "NewsArticle", "headline": "Los festivales defienden la prohibición de entrar con comida y bebida: \"La experiencia va más allá de un concierto\"", "publisher": "elDiario.es", "datePublished": "2023-08-15", "url": "https://www.eldiario.es/cultura/musica/festivales-defienden-prohibicion-entrar-comida-bebida-experiencia-concierto_1_10441069.html" },
+    { "@type": "NewsArticle", "headline": "Las IA generativas tienen un problema de propiedad intelectual", "publisher": "Newtral", "datePublished": "2023-04-23", "url": "https://www.newtral.es/ia-generativas-propiedad-intelectual-chatgpt-midjourney/20230423/" },
+    { "@type": "NewsArticle", "headline": "Gabeiras & Asociados presta asesoramiento en la primera Ley del Sistema Público de Cultura", "publisher": "Economist & Jurist", "datePublished": "2023-02-16", "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/gabeiras-asociados-presta-asesoramiento-en-la-primera-ley-del-sistema-publico-de-cultura/" }
+  ],
+  "@reverse": {
+    "author": [
+      { "@type": "Chapter", "name": "La propiedad intelectual: catalizador o limitador de la libertad creadora", "isPartOf": { "@type": "Book", "name": "Libertad, arte y cultura. Reflexiones jurídicas sobre la libertad de creación artística", "isbn": "978-84-126651-0-9", "datePublished": "2023" }, "pagination": "275-311", "url": "https://dialnet.unirioja.es/servlet/libro?codigo=916731" },
+      { "@type": "Chapter", "name": "La ley del cine y la ley de comunicación audiovisual. Hacia la diversidad cultural en el ámbito audiovisual", "isPartOf": { "@type": "Report", "name": "Informe sobre el estado de la cultura en España 2022", "publisher": "Fundación Alternativas" }, "url": "https://fundacionalternativas.org/wp-content/uploads/2023/02/informe_cultura_int.pdf" },
+      { "@type": "Book", "name": "Guía para la adopción de medidas de acción positiva en el ámbito de la cultura", "publisher": "Centro de Estudios Políticos y Constitucionales", "datePublished": "2022", "url": "https://www.cepc.gob.es/publicaciones/monografias/guia-para-la-adopcion-de-medidas-de-accion-positiva-en-el-ambito-de-la-cultura" },
+      { "@type": "Book", "name": "Catálogo de urgencias en el sector cultural", "publisher": "La Cultivada / Fundación Gabeiras", "datePublished": "2023", "url": "https://lacultivadaediciones.es/wp-content/uploads/2023/07/Catalogo-de-urgencias-en-el-sector-cultural_La-Cultivada_Fundacion-Gabeiras.pdf" },
+      { "@type": "Chapter", "name": "Protección de los contenidos en Internet: desde la web tv a la publicación de libros on line", "isPartOf": { "@type": "Book", "name": "Régimen jurídico de internet", "isbn": "84-9725-147-4", "datePublished": "2001" }, "pagination": "1455-1494", "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=603416" },
+      { "@type": "Chapter", "name": "La protección de sitios web", "isPartOf": { "@type": "Book", "name": "Régimen jurídico de internet", "isbn": "84-9725-147-4", "datePublished": "2001" }, "pagination": "1427-1454", "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=603415" }
+    ]
+  }
+}
